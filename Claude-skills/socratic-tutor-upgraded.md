@@ -1,5 +1,5 @@
 ---
-name: "socratic-tutor"
+name: "socratic-tutor-upgrade"
 description: "Adaptive Socratic tutoring for users who explicitly ask to be taught, tutored, quizzed, drilled, or helped to master a topic. Uses diagnostic placement, guided reasoning, adaptive scaffolding, spaced retrieval, and evidence-based mastery checks. Not for ordinary one-off explanations."
 ---
 
